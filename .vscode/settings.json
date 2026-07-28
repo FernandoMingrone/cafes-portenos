@@ -1,0 +1,27 @@
+{
+  // Emmet en archivos React/TSX (viene apagado ahí por defecto)
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "typescript": "typescriptreact"
+  },
+  // Tab expande la abreviación Emmet (div.card + Tab → <div className="card">)
+  "emmet.triggerExpansionOnTab": true,
+
+  // Renombrar un tag renombra solo su pareja (<div> ↔ </div>)
+  "editor.linkedEditing": true,
+
+  // Formateo automático al guardar, con Prettier
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // Sugerencias también adentro de strings → las clases de Tailwind autocompletan
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+
+  // Los imports usan el alias @/ en vez de ../../..
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+
+  // Los snippets aparecen primero en la lista de sugerencias
+  "editor.snippetSuggestions": "top"
+}

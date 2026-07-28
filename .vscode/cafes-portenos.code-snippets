@@ -1,0 +1,35 @@
+{
+  // Snippets propios del proyecto (deterministas, sin IA).
+  // Se editan acá mismo; para sumar uno nuevo: ⇧⌘P → "Snippets: Configure Snippets".
+  "React Server Component": {
+    "scope": "typescriptreact",
+    "prefix": "rsc",
+    "body": [
+      "export default async function ${1:${TM_FILENAME_BASE/(.*)/${1:/pascalcase}/}}() {",
+      "  $0",
+      "  return (",
+      "    <main></main>",
+      "  );",
+      "}"
+    ],
+    "description": "Componente de servidor async (App Router)"
+  },
+  "React Client Component": {
+    "scope": "typescriptreact",
+    "prefix": "rcc",
+    "body": [
+      "\"use client\";",
+      "",
+      "type ${1:Nombre}Props = {",
+      "  ${2}",
+      "};",
+      "",
+      "export function ${1:Nombre}({ ${3} }: ${1:Nombre}Props) {",
+      "  return (",
+      "    ${0}",
+      "  );",
+      "}"
+    ],
+    "description": "Componente de cliente con props tipadas"
+  }
+}

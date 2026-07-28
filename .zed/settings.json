@@ -1,0 +1,21 @@
+{
+  // Config de Zed para este proyecto (Zed NO lee .vscode/)
+  // Requiere la extensión "Biome" de Zed instalada (⌘⇧X → buscar Biome)
+
+  // Al guardar: formatea con Biome (indentación incluida)
+  "format_on_save": "on",
+  "formatter": {
+    "language_server": { "name": "biome" }
+  },
+
+  // Al formatear, además: aplicar fixes del linter y ordenar imports
+  "code_actions_on_format": {
+    "source.fixAll.biome": true,
+    "source.organizeImports.biome": true
+  },
+
+  // Errores visibles en la misma línea (el "Error Lens" nativo de Zed)
+  "diagnostics": {
+    "inline": { "enabled": true }
+  }
+}
